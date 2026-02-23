@@ -1,0 +1,103 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(193, 17, 31);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+#icon{
+ 
+  width: 62px;
+    height: 62px;
+    padding-right: 10px;
+}
+
+#links{
+   
+padding-right: 10px;
+}
+
+#navbar{
+    display: flex;
+    justify-content:
+space-between;
+    align-items: center;
+    padding: 5px;
+    background-color: rgb(17, 16, 21);
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana,
+sans-serif;
+}
+
+
+.noticias{
+    display: flex;
+    text-align: center;
+   
+justify-content:space-around;
+    padding: 6px;
+}
+
+.noticia{
+    font-family:'Segoe UI',
+Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(65, 65, 65);
+   
+background-color: rgb(245, 231, 231);
+    border: 4px solid rgb(0, 0, 0);
+}
+
+.escalacao{
+   
+text-align: center;
+    background-color: rgb(161, 20, 33);
+    margin:
+40px;
+}
+
+#titulo_escalacao{
+    text-align: center;
+    display: flex;
+   
+justify-content: space-around;
+}
+
+#mosqueteiro{
+    right: 0px;
+    bottom: -140px;
+   
+position: fixed;
+}
+
+#jogadores{
+   display: flex;
+   align-items: flex-start;
+  
+justify-content: space-around;
+}
+.jogador{
+    text-align: center;
+   
+
+}
+
+#icon_jogador{
+    width: 52px;
+}
+
+.img_noticia{
+    width: 300px;
+   
+height:200px;
+}
+
+footer {
+    background-color: rgb(17, 16, 21);
+    padding: 10px;
+    text-align:
+center;
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana,
+sans-serif;
+}
